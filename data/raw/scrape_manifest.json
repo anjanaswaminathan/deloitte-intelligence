@@ -1,0 +1,10 @@
+{
+  "company": "Deloitte",
+  "executed_at": "2026-12-06T04:40:00.162031+00:00",
+  "sources": {
+    "wikipedia": "success",
+    "wikidata": "success",
+    "deloitte_pages_success": 8,
+    "deloitte_pages_total": 8
+  }
+}

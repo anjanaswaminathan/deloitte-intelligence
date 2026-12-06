@@ -1,0 +1,17 @@
+node_id,name,relationship_type,sector,year_or_status,description
+NET-001,Monitor Deloitte,Subsidiary / Practice,Strategy Consulting,Acquired 2013,Multinational strategy consulting practice formed after acquiring Monitor Group (founded by Michael Porter).
+NET-002,Deloitte Digital,Subsidiary / Practice,Digital Agency & CX,Launched 2012,Creative digital consultancy combining agency design with enterprise platform engineering.
+NET-003,Deloitte Consulting LLP,Member Firm Subsidiary,Management & Tech Consulting,Active,"US-based consulting arm delivering enterprise technology, cloud, AI, and human capital transformations."
+NET-004,Deloitte USI (US India),Member Firm Delivery Arm,Global Delivery & Engineering,Active,"Offices of Deloitte US located in India supporting global US client engagements across consulting, tax, and audit."
+NET-005,Deloitte Tohmatsu Group,Member Firm,Professional Services (Japan),Joined 1975,"Japanese member firm network collaborating on enterprise AI, audit, and advisory initiatives."
+NET-006,Deloitte Anjin LLC,Member Firm,Accounting & Advisory (South Korea),Active,"South Korean member firm providing audit, tax, and financial advisory services."
+NET-007,Deloitte Corporate Finance,Subsidiary / Practice,Investment Banking & M&A,Active,"Independent advisory arm handling mergers, acquisitions, and private capital raises."
+NET-008,Amazon Web Services (AWS),Strategic Alliance,Cloud Infrastructure & AI,Global Priority Alliance,"Joint enterprise cloud migration, data analytics, security, and Cancer AI Alliance co-founder."
+NET-009,Google Cloud,Strategic Alliance,Cloud & Enterprise AI,Global Priority Alliance,"Enterprise data analytics, generative AI, and cloud transformation partnership."
+NET-010,NVIDIA,Strategic Alliance,AI & Accelerated Computing,Global Priority Alliance,"Collaboration on enterprise generative AI, deep learning models, and AI avatars (e.g., Rakuten Securities)."
+NET-011,SAP,Strategic Alliance,Enterprise ERP,Global Priority Alliance,Global collaboration enabling SAP S/4HANA cloud ERP and Kinetic Enterprise transformations.
+NET-012,Salesforce,Strategic Alliance,CRM & Customer Cloud,Global Priority Alliance,"CRM automation, industry clouds, and advisor experience solutions with Deloitte Digital."
+NET-013,ServiceNow,Strategic Alliance,Enterprise Workflow Automation,Global Priority Alliance,"Digitizing supply chains, HR, and IT workflows—achieving 400% supplier onboarding speed gains."
+NET-014,Oracle,Strategic Alliance,Cloud & Enterprise Software,Global Priority Alliance,"Cloud ERP, supply chain, and finance transformation solutions."
+NET-015,Workday,Strategic Alliance,HCM & Finance Cloud,Global Priority Alliance,Joint human capital management and enterprise financial cloud deployments.
+NET-016,Microsoft,Strategic Alliance,"Cloud, AI & Workplace",Global Alliance,"Enterprise cloud, Copilot/AI adoption, and co-funding the Cancer AI Alliance."

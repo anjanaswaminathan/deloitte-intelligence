@@ -1,0 +1,9 @@
+service_id,service_name,fy25_business_unit,fy25_growth_pct,category,description,scraped_confirmed
+SRV-001,Audit & Assurance,Audit & Assurance (A&A),3.8,Core Assurance,"Statutory financial statement audits, internal control assurance, IT audit analytics (Deloitte Omnia), and sustainability/ESG assurance.",True
+SRV-002,Technology & Transformation (Consulting),Technology & Transformation (T&T),4.7,Technology & AI,"Cloud modernization, Engineering, AI & Data, Enterprise Technology & Performance (SAP, Salesforce, ServiceNow, Workday), and Cyber resilience.",True
+SRV-003,"Strategy, Risk & Transactions","Strategy, Risk & Transactions (SR&T)",5.5,Strategy & Advisory,"Corporate strategy (Monitor Deloitte), M&A transaction advisory, valuation, forensics, regulatory compliance, and risk management.",True
+SRV-004,Tax & Legal,Tax & Legal (T&L),5.4,Tax & Legal,"Global corporate tax, OECD Pillar 2 compliance, transfer pricing, Global Employer Services, legal advisory, and AI-enabled tax automation.",True
+SRV-005,Deloitte Digital & Customer,Technology & Transformation (T&T),4.7,Digital & Creative,"Creative digital consultancy blending customer experience (CX) design, commerce platforms, marketing transformation, and Adobe/Salesforce clouds.",True
+SRV-006,Cyber & Resilience,Technology & Transformation (T&T),4.7,Cybersecurity,"Cyber Incident Readiness, Response, and Recovery (CIR3), zero-trust architecture, cloud security, and managed security operations.",True
+SRV-007,Human Capital & Finance Transformation,Technology & Transformation (T&T),4.7,Enterprise Operations,"Workforce transformation, HR & Workday cloud transformation, CFO advisory, and Business Process Solutions (BPS).",True
+SRV-008,Deloitte Private,Cross-Disciplinary,4.8,Private & Growth Markets,"Tailored advisory, audit, tax, and succession planning services for private enterprises, family businesses, and high-growth startups.",True

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deloitte | Enterprise Company Intelligence Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#overview" class="brand">
+        <span class="brand-mark">Deloitte<span class="green-dot">.</span></span>
+        <span class="brand-badge">INTELLIGENCE PLATFORM</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#overview" class="nav-link active">Overview</a>
+        <a href="#analytics" class="nav-link">Analytics</a>
+        <a href="#leadership" class="nav-link">Leadership</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#network" class="nav-link">Network &amp; Alliances</a>
+        <a href="#locations" class="nav-link">Global Footprint</a>
+        <a href="#pipeline" class="nav-link">Pipeline &amp; AI Audit</a>
+      </nav>
+      <div class="topbar-actions">
+        <button id="exportJsonBtn" class="btn btn-outline btn-sm" title="Download structured JSON dataset">Export JSON</button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle Navigation">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Company Overview Section -->
+    <section id="overview" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-main">
+            <div class="eyebrow-row">
+              <span class="pill pill-green">BIG FOUR LEADER</span>
+              <span class="pill pill-muted" id="legalStructurePill">DTTL Network</span>
+              <span class="pill pill-muted">Est. 1845 &bull; London, UK</span>
+            </div>
+            <h1>Deloitte Company Intelligence <span class="accent-text">&amp; Executive Analytics</span></h1>
+            <p class="hero-summary" id="aiCompanySummary">Loading verified company intelligence...</p>
+
+            <div class="social-bar" id="socialBar"></div>
+          </div>
+
+          <aside class="hero-card">
+            <div class="card-header-inline">
+              <h3>Corporate Profile Snapshot</h3>
+              <span class="status-dot">Verified Public Data</span>
+            </div>
+            <dl class="profile-meta" id="profileMeta"></dl>
+          </aside>
+        </div>
+
+        <!-- KPI Strip -->
+        <div class="kpi-grid" id="kpiGrid">
+          <div class="kpi-card">
+            <span class="kpi-label">FY2025 Global Revenue</span>
+            <strong class="kpi-value" id="kpiRevenue">$70.5B</strong>
+            <span class="kpi-sub text-green">+4.8% local currency YoY</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Global Workforce</span>
+            <strong class="kpi-value" id="kpiEmployees">470,000</strong>
+            <span class="kpi-sub">Across 150+ countries &amp; 700+ offices</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Leadership Profiles Tracked</span>
+            <strong class="kpi-value" id="kpiLeaders">22</strong>
+            <span class="kpi-sub" id="kpiDedupNote">Deduplicated from 26 raw records</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Network &amp; Tech Alliances</span>
+            <strong class="kpi-value" id="kpiNetwork">16</strong>
+            <span class="kpi-sub">Subsidiaries, Member Firms &amp; Cloud/AI Partners</span>
+          </div>
+        </div>
+
+        <!-- Historical Timeline Strip -->
+        <div class="panel timeline-panel">
+          <div class="panel-head">
+            <div>
+              <h2>Corporate Heritage &amp; Strategic Milestones (1845–2025)</h2>
+              <p class="muted">Extracted from Wikipedia &amp; Deloitte Global public disclosures</p>
+            </div>
+          </div>
+          <div class="timeline-track" id="timelineTrack"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Data Visualizations & Financial Analytics Section -->
+    <section id="analytics" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">TASK 5 &bull; DATA VISUALIZATIONS</span>
+            <h2>Interactive Intelligence Analytics</h2>
+            <p class="muted">SQLite-backed metrics across financials, leadership designations, service growth, and regional hubs.</p>
+          </div>
+        </div>
+
+        <div class="charts-grid">
+          <div class="panel chart-panel">
+            <div class="panel-head">
+              <h3>Global Revenue &amp; Headcount Growth (FY2021–FY2025)</h3>
+              <span class="badge">USD Billions / Workforce</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="financialsChart"></canvas>
+            </div>
+          </div>
+
+          <div class="panel chart-panel">
+            <div class="panel-head">
+              <h3>Leadership Distribution by Role Category</h3>
+              <span class="badge">SQL GROUP BY</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="leadershipChart"></canvas>
+            </div>
+          </div>
+
+          <div class="panel chart-panel">
+            <div class="panel-head">
+              <h3>FY2025 Service Line Growth Rates (%)</h3>
+              <span class="badge">Local Currency YoY</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="servicesChart"></canvas>
+            </div>
+          </div>
+
+          <div class="panel chart-panel">
+            <div class="panel-head">
+              <h3>Global Hub Distribution by Region</h3>
+              <span class="badge">Americas &bull; EMEA &bull; APAC</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="locationsChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership & Executive Intelligence Section -->
+    <section id="leadership" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">TASK 5B &bull; EXECUTIVE INTELLIGENCE</span>
+            <h2>Leadership, Governance &amp; Founders</h2>
+            <p class="muted">Search, filter by role or region, and click any executive card to inspect their full verified dossier and source links.</p>
+          </div>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="controls-bar">
+          <div class="search-box">
+            <input type="search" id="leaderSearch" placeholder="Search by name, title, entity, or keyword (e.g. CEO, CTO, India, AI)..." />
+          </div>
+          <div class="filter-group">
+            <select id="roleFilter">
+              <option value="ALL">All Role Categories</option>
+            </select>
+            <select id="regionFilter">
+              <option value="ALL">All Regions</option>
+            </select>
+            <button id="resetLeaderFilters" class="btn btn-ghost btn-sm">Reset</button>
+          </div>
+        </div>
+
+        <div class="results-meta" id="leaderResultsMeta"></div>
+        <div class="leaders-grid" id="leadersGrid"></div>
+
+        <!-- Governance Committees & C-Suite Transparency Note -->
+        <div class="governance-note-grid">
+          <div class="panel">
+            <h3>Global Board Oversight Committees</h3>
+            <p class="muted small">Standing committees under the Deloitte Global Board of Directors chaired by Anna Marks:</p>
+            <ul class="pill-list" id="committeesList"></ul>
+          </div>
+          <div class="panel">
+            <h3>C-Suite Structure Transparency (CFO / COO / CTO)</h3>
+            <p class="muted small">
+              Deloitte operates as a network of independent member firms under <strong>Deloitte Touche Tohmatsu Limited (DTTL)</strong>.
+              While technology leaders such as <strong>Bill Briggs</strong> (CTO, Deloitte Consulting) and <strong>John Gray</strong> (Global CTO) are publicly disclosed,
+              DTTL does not publish a single consolidated Global CFO or Global COO; instead, regional member firms appoint local CFO/COO officers and Deloitte runs dedicated global <em>CFO Program</em> and <em>COO Program</em> advisory practices.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industry & Services Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">INDUSTRY &amp; OFFERINGS</span>
+            <h2>Business Units &amp; Service Lines</h2>
+            <p class="muted">Verified service offerings scraped from <code>deloitte.com/global/en/services.html</code> mapped to FY2025 business units.</p>
+          </div>
+          <div class="filter-group">
+            <select id="serviceUnitFilter">
+              <option value="ALL">All FY25 Business Units</option>
+            </select>
+          </div>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Company Network & Alliances Section -->
+    <section id="network" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">TASK 5C &bull; COMPANY NETWORK</span>
+            <h2>Subsidiaries, Member Firms &amp; Strategic Alliances</h2>
+            <p class="muted">Explore how Deloitte Global connects specialized practices, regional member firms, and global cloud/AI alliances.</p>
+          </div>
+          <div class="tab-pills" id="networkTabs">
+            <button class="tab-pill active" data-type="ALL">All Nodes</button>
+            <button class="tab-pill" data-type="Subsidiary / Practice">Subsidiaries &amp; Practices</button>
+            <button class="tab-pill" data-type="Member Firm">Member Firms</button>
+            <button class="tab-pill" data-type="Strategic Alliance">Strategic Alliances</button>
+          </div>
+        </div>
+
+        <!-- Interactive SVG Network Relationship Map -->
+        <div class="panel network-visual-panel">
+          <div class="panel-head">
+            <h3>Interactive Corporate &amp; Leadership Relationship Graph</h3>
+            <span class="badge">Hover or click nodes to inspect</span>
+          </div>
+          <div class="network-svg-container" id="networkGraphContainer"></div>
+        </div>
+
+        <div class="network-grid" id="networkGrid"></div>
+      </div>
+    </section>
+
+    <!-- Global Presence / Locations Section -->
+    <section id="locations" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">GLOBAL FOOTPRINT</span>
+            <h2>Headquarters &amp; Key Regional Operating Hubs</h2>
+            <p class="muted">Representative strategic hubs across Deloitte's 150+ countries and 700+ office locations.</p>
+          </div>
+          <div class="tab-pills" id="locationRegionTabs">
+            <button class="tab-pill active" data-region="ALL">All Regions</button>
+            <button class="tab-pill" data-region="Americas">Americas (+7.1%)</button>
+            <button class="tab-pill" data-region="Asia Pacific">Asia Pacific (+4.9%)</button>
+            <button class="tab-pill" data-region="EMEA">EMEA (+3.5%)</button>
+          </div>
+        </div>
+
+        <!-- Interactive Global Footprint Map -->
+        <div class="panel map-panel">
+          <div class="panel-head map-head">
+            <div>
+              <h3>Interactive Global Hubs Map</h3>
+              <p class="muted small">Click any pin or table row below to inspect regional hub intelligence</p>
+            </div>
+            <div class="map-legend">
+              <span class="legend-item"><i class="legend-dot dot-hq"></i>Global HQ</span>
+              <span class="legend-item"><i class="legend-dot dot-americas"></i>Americas</span>
+              <span class="legend-item"><i class="legend-dot dot-apac"></i>Asia Pacific</span>
+              <span class="legend-item"><i class="legend-dot dot-emea"></i>EMEA</span>
+            </div>
+          </div>
+          <div id="globalFootprintMap" class="footprint-map" aria-label="Interactive Global Footprint Map"></div>
+        </div>
+
+        <div class="table-panel panel">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>City</th>
+                <th>Country</th>
+                <th>Region</th>
+                <th>Strategic Role</th>
+                <th>Primary Entity</th>
+                <th>FY25 Region Growth</th>
+              </tr>
+            </thead>
+            <tbody id="locationsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scraping, AI Integration & Data Quality Audit Section -->
+    <section id="pipeline" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">TASKS 2–4 &bull; METHODOLOGY &amp; AUDIT</span>
+            <h2>Automated Scraping, AI Processing &amp; Data Quality Report</h2>
+            <p class="muted">End-to-end provenance, deduplication metrics, and explicit missing-information disclosures.</p>
+          </div>
+        </div>
+
+        <div class="pipeline-steps-grid">
+          <div class="panel step-card">
+            <span class="step-num">01</span>
+            <h3>Automated Scraping</h3>
+            <p class="muted small"><code>scripts/01_scrape_deloitte.py</code> queries Wikipedia REST API, Wikidata Entity API (Q491748), and 8 live <code>deloitte.com</code> pages via BeautifulSoup.</p>
+          </div>
+          <div class="panel step-card">
+            <span class="step-num">02</span>
+            <h3>AI &amp; NLP Processing</h3>
+            <p class="muted small"><code>scripts/02_ai_process_and_clean.py</code> extracts unstructured text, categorizes roles, normalizes aliases, removes duplicates, and flags missing fields.</p>
+          </div>
+          <div class="panel step-card">
+            <span class="step-num">03</span>
+            <h3>SQLite Database</h3>
+            <p class="muted small"><code>scripts/03_build_database.py</code> persists normalized tables in <code>data/deloitte_intelligence.db</code> and exports unified JSON/CSV datasets.</p>
+          </div>
+        </div>
+
+        <div class="audit-grid">
+          <div class="panel">
+            <h3>Missing Information &amp; Verification Audit</h3>
+            <div id="missingInfoList" class="audit-list"></div>
+          </div>
+          <div class="panel">
+            <h3>Validation &amp; Deduplication Checks</h3>
+            <div id="validationChecksList" class="audit-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Deloitte Company Intelligence Platform</strong> &bull; Built for Stage-X Space Data Analyst Practical Assessment
+      </div>
+      <div class="muted small">
+        All facts verified from public sources (deloitte.com, Wikipedia, Wikidata). Zero fabricated executive records.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Executive Detail Modal -->
+  <div id="leaderModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Optional local file:// data fallback + live HTTP fetch in app.js -->
+  <script src="data/dashboard_data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

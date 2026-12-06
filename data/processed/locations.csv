@@ -1,0 +1,13 @@
+location_id,city,country,region,role,entity,fy25_region_growth_pct,latitude,longitude
+LOC-001,London,United Kingdom,EMEA,Global Headquarters (DTTL),Deloitte Touche Tohmatsu Limited,3.5,51.5145,-0.1066
+LOC-002,New York,United States,Americas,Global Executive Office & US HQ,Deloitte LLP (US),7.1,40.759,-73.981
+LOC-003,Westlake (Texas),United States,Americas,Deloitte University (Leadership Campus),Deloitte US,7.1,32.9896,-97.1945
+LOC-004,Toronto,Canada,Americas,Canadian National Hub,Deloitte Canada,7.1,43.6487,-79.3854
+LOC-005,Mumbai / Bengaluru / Hyderabad,India,Asia Pacific,Deloitte South Asia & Deloitte USI Delivery Hubs,Deloitte India & Deloitte USI,4.9,12.9716,77.5946
+LOC-006,Tokyo,Japan,Asia Pacific,Deloitte Tohmatsu Group HQ,Deloitte Tohmatsu Group,4.9,35.6762,139.6503
+LOC-007,Shanghai / Hong Kong,China,Asia Pacific,Deloitte China Regional Hub,Deloitte China,4.9,31.2304,121.4737
+LOC-008,Sydney,Australia,Asia Pacific,Deloitte Australia HQ,Deloitte Australia,4.9,-33.8688,151.2093
+LOC-009,Paris,France,EMEA,Deloitte France HQ,Deloitte France,3.5,48.8566,2.3522
+LOC-010,Munich / Frankfurt,Germany,EMEA,Deloitte Germany HQ,Deloitte Germany,3.5,48.1351,11.582
+LOC-011,Dublin,Ireland,EMEA,Global Technology & Blockchain Lab Hub,Deloitte Global Technology / Ireland,3.5,53.3498,-6.2603
+LOC-012,Johannesburg,South Africa,EMEA,Deloitte Africa Hub,Deloitte Africa,3.5,-26.2041,28.0473

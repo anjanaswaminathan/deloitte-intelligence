@@ -1,0 +1,62 @@
+{
+  "source": "Wikidata (Q491748)",
+  "scraped_at": "2026-12-06T04:39:35.769269+00:00",
+  "labels": {
+    "language": "en",
+    "value": "Deloitte"
+  },
+  "descriptions": {
+    "language": "en",
+    "value": "multinational professional services network founded in 1845"
+  },
+  "claims_summary": {
+    "inception": [
+      "+1845-00-00T00:00:00Z"
+    ],
+    "official_website": [
+      "https://www.deloitte.com",
+      "https://www2.deloitte.com/in/en.html"
+    ],
+    "headquarters_location": [
+      "Q60",
+      "Q84"
+    ],
+    "founded_by": [
+      "Q2581028",
+      "Q5545281"
+    ],
+    "chief_executive_officer": [
+      "Q26251177"
+    ],
+    "employees": [
+      "+334800",
+      "+345374"
+    ],
+    "total_revenue": [
+      "+47600000000",
+      "+50200000000"
+    ],
+    "industry": [
+      "Q23700345",
+      "Q10757701"
+    ],
+    "subsidiaries": [
+      "Q106802983",
+      "Q48998489",
+      "Q18046528",
+      "Q63341348",
+      "Q75739209"
+    ],
+    "x_username": [
+      "Deloitte"
+    ],
+    "linkedin_company_id": [
+      "deloitte"
+    ],
+    "instagram_username": [
+      "lifeatdeloitteus"
+    ]
+  },
+  "sitelinks_count": 52,
+  "status": "success"
+}

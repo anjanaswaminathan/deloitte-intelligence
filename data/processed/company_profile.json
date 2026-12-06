@@ -1,0 +1,77 @@
+{
+  "company_name": "Deloitte",
+  "legal_name": "Deloitte Touche Tohmatsu Limited (DTTL)",
+  "tagline": "Making an impact that matters",
+  "industry": "Professional Services (Big Four)",
+  "business_domain": "Audit & Assurance, Consulting, Strategy & Risk, Financial Advisory, Tax & Legal",
+  "founded_year": 1845,
+  "founders": [
+    "William Welch Deloitte (1845)",
+    "George Touche (Touche Niven, 1898/1900)",
+    "Charles Waldo Haskins & Elijah Watt Sells (1896)",
+    "Nobuzo Tohmatsu (Tohmatsu Aoki & Co., 1968)"
+  ],
+  "headquarters": "1 New Street Square, London, EC4A 3HQ, United Kingdom",
+  "us_executive_office": "1221 Avenue of the Americas, New York, NY 10020, USA",
+  "revenue_fy2025_usd_b": 70.5,
+  "employees_fy2025": 470000,
+  "countries_operated": "150+",
+  "offices_global": "700+",
+  "legal_structure": "Private company limited by guarantee (Deloitte Touche Tohmatsu Limited - DTTL)",
+  "social_links": {
+    "website": "https://www.deloitte.com",
+    "linkedin": "https://www.linkedin.com/company/deloitte",
+    "twitter_x": "https://www.twitter.com/deloitte",
+    "youtube": "https://www.youtube.com/user/deloittevideo/featured",
+    "facebook": "https://www.facebook.com/deloitte",
+    "instagram": "https://www.instagram.com/deloitte"
+  },
+  "ai_company_summary": "Deloitte (Deloitte Touche Tohmatsu Limited) is the world's largest professional services network by revenue (US$70.5B in FY2025) and headcount (~470,000 professionals across 150+ countries). Founded in 1845 in London by William Welch Deloitte, the network is led globally by CEO Joe Ucuzoglu and Global Chair Anna Marks, delivering Audit & Assurance, Technology & Transformation, Strategy, Risk & Transactions, and Tax & Legal services.",
+  "ai_engine_used": "Extractive NLP & Verified Source Synthesis",
+  "wikipedia_extract": "Deloitte is a multinational professional services network based in London, England. It is the largest professional services network in the world by revenue and number of employees, and is one of the Big Four accounting firms, along with EY, KPMG, and PwC. The Deloitte network is composed of member firms of Deloitte Touche Tohmatsu Limited, a private company limited by guarantee incorporated in England and Wales.",
+  "governance_committees": [
+    "Audit, Finance & Investment Committee (AFIC)",
+    "Purpose, Sustainability & Culture Committee (PSCC)",
+    "Risk & Ethics Committee (REC)",
+    "Stewardship Committee (SC)",
+    "Transformation Committee (TC)"
+  ],
+  "milestones": [
+    {
+      "year": 1845,
+      "event": "William Welch Deloitte opens his accounting office on Basinghall Street, London."
+    },
+    {
+      "year": 1890,
+      "event": "First overseas office opens on Wall Street, New York."
+    },
+    {
+      "year": 1952,
+      "event": "Merges with Haskins & Sells to form Deloitte Haskins & Sells."
+    },
+    {
+      "year": 1989,
+      "event": "Merges with Touche Ross in the US to form Deloitte & Touche."
+    },
+    {
+      "year": 1993,
+      "event": "International firm renamed Deloitte Touche Tohmatsu."
+    },
+    {
+      "year": 2002,
+      "event": "Absorbs major Arthur Andersen practices in the UK, Europe, and the Americas."
+    },
+    {
+      "year": 2013,
+      "event": "Acquires Monitor Group to establish Monitor Deloitte strategy practice."
+    },
+    {
+      "year": 2023,
+      "event": "Joe Ucuzoglu becomes Global CEO; Anna Marks begins term as Global Chair."
+    },
+    {
+      "year": 2025,
+      "event": "Global revenue reaches US$70.5B across 470,000 professionals."
+    }
+  ]
+}

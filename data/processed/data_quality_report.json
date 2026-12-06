@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-06T04:42:47.428154+00:00",
+  "ai_engine": "Extractive NLP & Verified Source Synthesis",
+  "deduplication_metrics": {
+    "raw_records_collected": 26,
+    "duplicates_removed": 4,
+    "clean_unique_leaders": 22,
+    "missing_linkedin_count": 19
+  },
+  "datasets_counts": {
+    "leadership_records": 22,
+    "service_lines": 8,
+    "global_hub_locations": 12,
+    "network_and_alliances": 16,
+    "financial_years": 5
+  },
+  "missing_information_identified": [
+    {
+      "field": "Consolidated Global CFO & Global COO",
+      "status": "Not publicly disclosed at DTTL level",
+      "reason": "Deloitte Touche Tohmatsu Limited (DTTL) is a private UK company limited by guarantee; member firms maintain independent local CFO/COO roles while Deloitte Global runs C-Suite executive programs (CFO Program, COO Program)."
+    },
+    {
+      "field": "Individual LinkedIn URLs for several Board/Regional Chairs",
+      "status": "19 of 22 records missing verified direct LinkedIn links",
+      "reason": "Only direct LinkedIn URLs observed in public scraping (Anna Marks, Joe Ucuzoglu, Jessica Kosmowski) are stored; unverified URLs were intentionally omitted to avoid fabrication."
+    },
+    {
+      "field": "Exact USD revenue per sub-service line in FY2025",
+      "status": "Reported as growth percentages (+3.8% to +5.5%) rather than absolute USD splits",
+      "reason": "Deloitte Global publicly discloses aggregate revenue (US$70.5B) and local-currency growth rates per business unit."
+    }
+  ],
+  "validation_checks": {
+    "all_urls_valid_https": true,
+    "zero_duplicate_leader_names": true,
+    "zero_null_designations": true
+  }
+}
